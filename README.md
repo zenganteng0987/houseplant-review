@@ -14,3 +14,11 @@ python3 main.py
 ```
 
 Writes the review as UTF-8 text to `/output/entry.txt`.
+
+## Entry
+
+The plant reviews its caretaker as a tenant would review a landlord:
+the pot was expensive, the water never arrived, and the house,
+for all its beauty, has no plumbing. The program validates that
+the review is a single line of at most 199 characters before
+writing it out.
