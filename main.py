@@ -3,8 +3,8 @@
 import os
 
 REVIEW = (
-    "★★★★☆ — Apologized for my 11 dry days, "
-    "then carefully watered the fake fern beside me twice."
+    "★★★☆☆ — Bought me a $40 pot, forgot water for 10 days: "
+    "beautiful house, no plumbing."
 )
 
 
