@@ -1,4 +1,4 @@
-"""Write the houseplant's one-line review of its caretaker."""
+"""Write the houseplant's one-line review of its caretaker to /output/entry.txt."""
 
 import os
 
